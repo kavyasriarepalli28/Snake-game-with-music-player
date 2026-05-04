@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --color-cyan-glow: rgba(34, 211, 238, 0.8);
+  --color-pink-glow: rgba(232, 121, 249, 0.8);
+}
+
+@layer utilities {
+  .neon-text-cyan {
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.8), 0 0 20px rgba(34, 211, 238, 0.4);
+  }
+  .neon-border-cyan {
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.4), inset 0 0 5px rgba(34, 211, 238, 0.2);
+  }
+  .neon-text-pink {
+    text-shadow: 0 0 10px rgba(232, 121, 249, 0.8);
+  }
+  .game-grid {
+    background-image: radial-gradient(rgba(34, 211, 238, 0.15) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
